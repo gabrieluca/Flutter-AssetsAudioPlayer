@@ -11,3 +11,6 @@ export 'package:assets_audio_player/src/notification.dart';
 export 'package:assets_audio_player/src/loop.dart';
 export 'package:assets_audio_player/src/cache/cache.dart';
 export 'package:assets_audio_player/src/errors.dart';
+
+// Web platform support (conditional)
+export 'src/web/web_plugin.dart';
